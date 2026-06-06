@@ -1,0 +1,26 @@
+<resources>
+    <style name="Theme.Ex4WellnessTracker" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/questBerry</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/questHeroCard</item>
+        <item name="colorOnPrimaryContainer">@color/questInk</item>
+        <item name="colorSecondary">@color/questMintStrong</item>
+        <item name="colorOnSecondary">@color/questInk</item>
+        <item name="colorSecondaryContainer">@color/questMintSoft</item>
+        <item name="colorOnSecondaryContainer">@color/questInk</item>
+        <item name="colorTertiary">@color/questSky</item>
+        <item name="colorOnTertiary">@color/questInk</item>
+        <item name="colorTertiaryContainer">@color/questSkySoft</item>
+        <item name="colorOnTertiaryContainer">@color/questInk</item>
+        <item name="colorSurface">@color/questPanel</item>
+        <item name="colorOnSurface">@color/questInk</item>
+        <item name="colorSurfaceVariant">@color/questMist</item>
+        <item name="colorOnSurfaceVariant">@color/questInkSoft</item>
+        <item name="colorOutline">@color/questOutline</item>
+        <item name="android:windowBackground">@color/questShell</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/questShell</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

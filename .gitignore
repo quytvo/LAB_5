@@ -1,0 +1,17 @@
+.DS_Store
+*.iml
+
+.idea/
+.gradle/
+local.properties
+
+build/
+app/build/
+captures/
+.cxx/
+
+*.apk
+*.aab
+*.ap_
+
+out/

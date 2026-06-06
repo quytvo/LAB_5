@@ -1,0 +1,32 @@
+<resources>
+    <color name="questShell">#F4F8FB</color>
+    <color name="questPanel">#FFFFFF</color>
+    <color name="questMist">#DCE8F2</color>
+    <color name="questInk">#0F172A</color>
+    <color name="questInkSoft">#526072</color>
+    <color name="questBerry">#2563EB</color>
+    <color name="questBerryDark">#1D4ED8</color>
+    <color name="questSun">#F59E0B</color>
+    <color name="questSunSoft">#FDE68A</color>
+    <color name="questMintStrong">#14B8A6</color>
+    <color name="questMintSoft">#CCFBF1</color>
+    <color name="questSky">#38BDF8</color>
+    <color name="questSkySoft">#E0F2FE</color>
+    <color name="questHeroCard">#DBEAFE</color>
+    <color name="questHeroStroke">#93C5FD</color>
+    <color name="questMintCard">#CCFBF1</color>
+    <color name="questSkyCard">#E0F2FE</color>
+    <color name="questOutline">#CBD5E1</color>
+    <color name="questBadgeLocked">#E5EDF5</color>
+    <color name="questBadgeLockedStroke">#B6C4D2</color>
+    <color name="questBadgeBronze">#FEF3C7</color>
+    <color name="questBadgeBronzeStroke">#D97706</color>
+    <color name="questBadgeActive">#CCFBF1</color>
+    <color name="questBadgeActiveStroke">#0F766E</color>
+    <color name="questBadgeChampion">#DBEAFE</color>
+    <color name="questBadgeChampionStroke">#2563EB</color>
+    <color name="questPopupSurface">#ECFEFF</color>
+    <color name="questPopupStroke">#0891B2</color>
+    <color name="progressTrack">#D7E4F3</color>
+    <color name="ic_launcher_background">#2563EB</color>
+</resources>

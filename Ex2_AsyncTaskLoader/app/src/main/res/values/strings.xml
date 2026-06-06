@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Ex2 Link Peek</string>
+    <string name="url_hint">Paste a website URL</string>
+    <string name="default_url">https://www.example.com</string>
+    <string name="load_data">Fetch Preview</string>
+    <string name="result_placeholder">Submit a link to download a 500-character preview from the page.</string>
+    <string name="loading_message">Contacting the website...</string>
+    <string name="error_empty_url">Please enter a website address.</string>
+    <string name="error_invalid_url">That address is invalid. Use a full http:// or https:// link.</string>
+    <string name="error_http_status">The server replied with HTTP status %1$d.</string>
+    <string name="error_network">Unable to fetch preview: %1$s</string>
+    <string name="error_empty_response">The link returned an empty response.</string>
+    <string name="error_unknown">Something unexpected happened while loading the preview.</string>
+    <string name="hero_kicker">ASYNC LOADER</string>
+    <string name="hero_title">Quick Website Preview</string>
+    <string name="hero_body">Type a URL, run the loader, and inspect the first part of the remote response without blocking the UI.</string>
+    <string name="preview_title">Response preview</string>
+</resources>

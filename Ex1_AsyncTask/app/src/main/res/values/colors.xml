@@ -1,0 +1,11 @@
+<resources>
+    <color name="ic_launcher_background">#4F46E5</color>
+    <color name="ex1Background">#F5F7FF</color>
+    <color name="ex1Hero">#E0E7FF</color>
+    <color name="ex1Panel">#FFFFFF</color>
+    <color name="ex1Primary">#4F46E5</color>
+    <color name="ex1Accent">#22C55E</color>
+    <color name="ex1Track">#D7DCFF</color>
+    <color name="ex1TextPrimary">#1E1B4B</color>
+    <color name="ex1TextSecondary">#5B5F7A</color>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Ex1 Pulse Sprint</string>
+    <string name="start_async_task">Launch Sprint</string>
+    <string name="status_idle">Board ready. Tap launch to begin.</string>
+    <string name="status_starting">Initializing sprint...</string>
+    <string name="status_count_format">Checkpoint %1$d of 10</string>
+    <string name="status_finished">Sprint complete. Nice pace.</string>
+    <string name="hero_kicker">ASYNC DEMO</string>
+    <string name="hero_title">Pulse Sprint Countdown</string>
+    <string name="hero_body">A compact dashboard that reveals AsyncTask progress one second at a time.</string>
+    <string name="progress_title">Live progress</string>
+    <string name="progress_hint">The meter fills whenever the background task publishes an update.</string>
+    <string name="status_title">Sprint status</string>
+</resources>
